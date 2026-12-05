@@ -1,5 +1,5 @@
-const CACHE = 'praya-ar-980a205289d770f1';
-const FILES = ["assets/index-BBPq5vaF.js","assets/index-BhyoQTl4.css","assets/vision_bundle-Cn77874a.js","assets/worker-B4gZ2Aki.js","index.html","mediapipe/hand_landmarker.task","mediapipe/wasm/vision_wasm_internal.js","mediapipe/wasm/vision_wasm_internal.wasm","mediapipe/wasm/vision_wasm_nosimd_internal.js","mediapipe/wasm/vision_wasm_nosimd_internal.wasm"];
+const CACHE = 'praya-ar-7d2d297a9c18e611';
+const FILES = ["assets/index-BhyoQTl4.css","assets/index-Bm_KOfH5.js","assets/vision_bundle-Cn77874a.js","assets/worker-B4gZ2Aki.js","index.html","mediapipe/hand_landmarker.task","mediapipe/wasm/vision_wasm_internal.js","mediapipe/wasm/vision_wasm_internal.wasm","mediapipe/wasm/vision_wasm_nosimd_internal.js","mediapipe/wasm/vision_wasm_nosimd_internal.wasm"];
 ﻿/* CACHE and FILES are injected by the build plugin. Never installed in dev. */
 const RUNTIME_CACHE = 'praya-models-v1';
 self.addEventListener('install', event => {
